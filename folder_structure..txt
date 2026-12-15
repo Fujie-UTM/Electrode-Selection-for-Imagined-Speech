@@ -1,0 +1,59 @@
+卷 Windows 的文件夹 PATH 列表
+卷序列号为 9851-D662
+C:.
++---electrode selection IBCIC2020
+|   +---.spyproject
+|   +---config
+|   +---data
+|   |   +---0_raw_data
+|   |   |   \---Track#3 Imagined speech classification
+|   |   |       +---Test set
+|   |   |       +---Training set
+|   |   |       \---Validation set
+|   |   +---1_epoch_data
+|   |   \---2_preprocessed
+|   +---results
+|   |   \---ML_electrode_selection
+|   |       +---features
+|   |       +---figures
+|   |       |   +---electrode_importance
+|   |       |   \---loso
+|   |       +---loso_performance
+|   |       +---ranking_consistency
+|   |       \---scores
+|   \---utility
+\---electrode selection KaraOne
+    +---.spyproject
+    |   \---config
+    |       +---backups
+    |       \---defaults
+    +---config
+    +---data
+    |   +---0_raw_data
+    |   |   \---Kara One with correct labels
+    |   |       +---MM05
+    |   |       +---MM08
+    |   |       +---MM09
+    |   |       +---MM10
+    |   |       +---MM11
+    |   |       +---MM12
+    |   |       +---MM14
+    |   |       +---MM15
+    |   |       +---MM16
+    |   |       +---MM18
+    |   |       +---MM19
+    |   |       +---MM20
+    |   |       +---MM21
+    |   |       \---P02
+    |   +---1_epoch_data
+    |   \---2_preprocessed
+    +---results
+    |   \---ML_electrode_selection
+    |       +---features
+    |       +---figures
+    |       |   +---electrode_importance
+    |       |   \---loso
+    |       +---loso_performance
+    |       +---ranking_consistency
+    |       \---scores
+    \---utility
